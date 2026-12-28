@@ -4,7 +4,7 @@ open Lake DSL
 package "RootPolytopeProjections" where
   version := v!"0.1.0"
   packagesDir := ".lake/packages"
-  buildDir := "C:/root-polytope-projections-kernel-build"
+  buildDir := ".lake/build"
   leanOptions := #[
     ⟨`autoImplicit, false⟩,
     ⟨`pp.unicode.fun, true⟩,
